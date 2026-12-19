@@ -30,4 +30,4 @@ You can type code in it or use the buttons to perform actions. Try having a bit 
 
 BookUI+ — a simple bookmarklet that helps you run and test code right from your browser.
 
-Made by JamesyDeveloper (@Jamesy-tech on GitHub)
+Made by Jamesy (@Jamesy-tech on GitHub)
